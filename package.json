@@ -1,0 +1,9 @@
+{
+  "name": "northwind-pay",
+  "private": true,
+  "workspaces": [
+    "services/*/*",
+    "libs/*",
+    "web/*"
+  ]
+}

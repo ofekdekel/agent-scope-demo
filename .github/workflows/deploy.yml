@@ -1,0 +1,3 @@
+name: deploy.yml
+on: [push]
+jobs: {}
